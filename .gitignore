@@ -1,0 +1,22 @@
+# Unity 核心忽略（必加）
+/Library/
+/Temp/
+/Obj/
+/Build/
+/Builds/
+/Logs/
+/UserSettings/
+/Packages/packages-lock.json
+/ProjectSettings/ProjectVersion.txt
+/ProjectSettings/GraphicsSettings.asset
+
+# XR 相关缓存（可选，已包含在Library中）
+/Library/PackageCache/
+/Library/PackageManager/
+
+# 其他无用文件
+*.apk
+*.unitypackage
+*.prefab.meta
+*.mat.meta
+*.asset.meta
